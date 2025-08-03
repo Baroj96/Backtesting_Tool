@@ -1,0 +1,11 @@
+{
+    "symbols" : [
+        "AAPL", "MSFT", "GOOGL", "AMZN", "TSLA", "META", "NVDA", "UNH", "JNJ",
+        "V", "PG", "XOM", "JPM", "HD", "MA", "LLY", "CVX", "PEP", "ABBV",
+        "KO", "MRK", "AVGO", "BAC", "COST", "MCD", "WMT", "PFE", "TMO", "DIS",
+        "ADBE", "CSCO", "NFLX", "CMCSA", "ACN", "TXN", "INTC", "LIN", "NKE", "QCOM",
+        "EURUSD=X", "GBPUSD=X", "USDJPY=X", "AUDUSD=X", "USDCAD=X", 
+        "USDCHF=X", "NZDUSD=X", "EURGBP=X", "EURJPY=X", "GBPJPY=X",
+        "BTC-USD", "ETH-USD", "BNB-USD", "XRP-USD", "ADA-USD"
+    ]
+}
